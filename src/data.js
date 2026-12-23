@@ -65,8 +65,17 @@ export const education = [
   }
 ];
 
-
-// ACHIEVEMENTS
 export const achievements = [
-  "CodeChef C Programming Certificate"
+  "Full Stack Development - Front End",
+  "Programming through Python",
+  "Design and Analysis of Algorithms",
+  "Algorithmic Problem Solving",
+  "Data Structures in C",
+  "Data Structures in C",
+  "OOPS through Java",
+  "Problem Solving and Computer Programming through C",
+  "Acquiring Data",
+  "Data Processing and Visualisation",
+  "Exploratory Data Analysis",
+  "CS401: Operating Systems"
 ];

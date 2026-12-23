@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 
@@ -10,6 +11,7 @@ export default function Navbar() {
     "Skills",
     "Projects",
     "Education",
+    "Certificates",
     "Contact"
   ];
 

@@ -1,9 +1,11 @@
+
 import {
   Mail,
   Code,
   GraduationCap,
   Award
 } from "lucide-react";
+
 import Navbar from "./Navbar.jsx";
 import SectionHeading from "./SectionHeading.jsx";
 
@@ -20,6 +22,7 @@ function App() {
     <>
       <Navbar />
 
+      {/* HOME */}
       <section id="home" className="hero">
         <div className="hero-content">
           <p className="intro">HELLO, I'M</p>
@@ -47,6 +50,7 @@ function App() {
         </div>
       </section>
 
+      {/* ABOUT */}
       <section id="about" className="section">
         <SectionHeading title="About Me" />
 
@@ -62,6 +66,7 @@ function App() {
         </div>
       </section>
 
+      {/* SKILLS */}
       <section id="skills" className="section">
         <SectionHeading title="My Skills" />
 
@@ -75,6 +80,7 @@ function App() {
         </div>
       </section>
 
+      {/* PROJECTS */}
       <section id="projects" className="section">
         <SectionHeading title="My Projects" />
 
@@ -98,6 +104,7 @@ function App() {
         </div>
       </section>
 
+      {/* EDUCATION */}
       <section id="education" className="section">
         <SectionHeading title="Education" />
 
@@ -117,17 +124,21 @@ function App() {
         </div>
       </section>
 
-      <section className="section">
-        <SectionHeading title="Achievements" />
+      {/* CERTIFICATIONS */}
+      <section id="certificates" className="section">
+        <SectionHeading title="My Certifications" />
 
-        {achievements.map((achievement, index) => (
-          <div className="achievement-card" key={index}>
-            <Award size={25} />
-            <h3>{achievement}</h3>
-          </div>
-        ))}
+        <div className="skills-grid">
+          {achievements.map((certificate, index) => (
+            <div className="skill-card" key={index}>
+              <Award size={24} />
+              <h3>{certificate}</h3>
+            </div>
+          ))}
+        </div>
       </section>
 
+      {/* CONTACT */}
       <section id="contact" className="section contact">
         <SectionHeading title="Let's Connect" />
 
@@ -143,17 +154,27 @@ function App() {
           <Mail size={20} />
           {profile.email}
         </a>
-<div className="social-links">
-  <a href={profile.github} target="_blank" rel="noreferrer">
-    GitHub
-  </a>
 
-  <a href={profile.linkedin} target="_blank" rel="noreferrer">
-    LinkedIn
-  </a>
-</div>
+        <div className="social-links">
+          <a
+            href={profile.github}
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub
+          </a>
+
+          <a
+            href={profile.linkedin}
+            target="_blank"
+            rel="noreferrer"
+          >
+            LinkedIn
+          </a>
+        </div>
       </section>
 
+      {/* FOOTER */}
       <footer>
         <p>
           © {new Date().getFullYear()} {profile.name}.
